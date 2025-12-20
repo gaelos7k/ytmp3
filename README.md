@@ -24,7 +24,7 @@ winget install Gyan.FFmpeg
 
 **2. Instale o ytmp3:**
 ```bash
-git clone <repository-url>
+git clone <https://github.com/gaelos7k/ytmp3.git>
 cd ytmp3
 python -m venv .venv
 
