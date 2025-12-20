@@ -1,5 +1,4 @@
 import shutil
-from ytmp3.utils import check_ffmpeg
 
 
 def test_check_ffmpeg_exists():
