@@ -40,3 +40,5 @@ htmlcov/
 
 # Downloaded files
 downloads/
+
+ytmp3.egg-info/*
